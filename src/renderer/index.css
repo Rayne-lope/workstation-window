@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-craft-bg text-[#F0ECE4] font-body text-md antialiased overflow-hidden select-none;
+  }
+
+  /* Custom dark scrollbars matching premium macOS feel */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0F0F0F;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #252525;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #ECC864;
+  }
+}
+
+@layer utilities {
+  /* Subtle Background Dot Pattern from Style Guide Section 11 */
+  .dot-pattern {
+    background-color: #0F0F0F;
+    background-image: radial-gradient(#1E1E1E 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  
+  /* active state styling utility */
+  .active-ring {
+    box-shadow: 0 0 0 1px #ECC864, 0 8px 32px rgba(236, 200, 100, 0.08);
+  }
+}
